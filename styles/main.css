@@ -242,12 +242,13 @@ section {
 
 /* Footer */
 footer .row {
+    flex-direction: row;
     justify-content: center;
 }
 footer ul {
-    display: inline-block;
     list-style: none;
     padding: 0;
+    text-align: right;
 }
 
 footer ul li {
